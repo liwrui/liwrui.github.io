@@ -27,6 +27,7 @@ Email:liwr@hit.edu.cn/liwr618@163.com
 [中文主页](https://homepage.hit.edu.cn/liwenrui?lang=zh)
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 One paper has been accepted by **CAAI Transactions on Intelligence Technology （CAAI-A）** as corresponding author!
 - *2026.08*: &nbsp;🎉🎉 One paper has been accepted by **SCIENTIA SINICA Informationis(中国科学：信息科学 CCF-A)** as first author!
 - *2026.08*: &nbsp;🎉🎉 One collaborative paper has been accepted by **IEEE JSTARS**! Congratulations to Dongjie!
 - *2026.07*: &nbsp;🎉🎉 One paper has been accepted by **IEEE TMM (CCF-A)** as first author! Congratulations to Hongtao!
@@ -91,36 +92,37 @@ Email:liwr@hit.edu.cn/liwr618@163.com
 17. Yeyu Chai, Wei Han, Haoyu Zhuang, Rui Zhao, **Wenrui Li<sup>#</sup>**, Xiaopeng Fan , "Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding", in **ACM International Conference on Multimedia** (ACM MM), 2026.
 18. RunLin Yu*, Yipu Gong*, **Wenrui Li<sup>#</sup>**, Aiwen Sun, Mengren Zheng, "Discrepancy-Aware Attention Network for Enhanced Audio-Visual Zero-Shot Learning", in **ACM International Conference on Multimedia** (ACM MM), 2025.
 19. Zhe Yang, **Wenrui Li<sup>#</sup>** and Guanghui Cheng<sup>#</sup>. “SHMamba: Structured Hyperbolic State Space Model for Audio-Visual Question Answering”, **IEEE Transactions on Audio, Speech and Language Processing** (T-ASL), 2025.
-20. **Wenrui Li**, Zhengyu Ma, Jinqiao Shi<sup>#</sup> and Xiaopeng Fan. “The style transformer with common knowledge optimization for image text retrieval,” in **IEEE Signal Processing Letter** (SPL), 2023.
-21. **Wenrui Li**, Zhengyu Ma, LiangJian Deng and Xiaopeng Fan<sup>#</sup>. “Modality Fusion Spiking Transformer Network for AudioVisual Zero Shot Learning,” in **IEEE International Conference on Multimedia and Expo** (ICME), Oral, Brisbane, Australia, 2023.
-22. **Wenrui Li** and Xiaopeng Fan<sup>#</sup>. “Image-Text Alignment and Retrieval Using Light-Weight Transformer”, **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2022.
-23. Siteng Ma, Xiaoyu Niu, Haocheng Tang, Zhe Yang, Jisheng Chu and **Wenrui Li**<sup>#</sup>, "Fusion-regularized Alignment Modality-adaptive Audio-Visual Network  for Audio-Visual Zero-Shot Learning", **Neurocomputing**, 2026.
-24. Zhe Yang, **Wenrui Li<sup>#</sup>**, Jingxiu Hou and Guanghui Cheng<sup>#</sup>. Multi-Modal Spiking Tensor Regression Network for Audio-Visual Zero-Shot Learning, **Neurocomputing**, 2025.
-25. Dan Xu\*, Jinyu Zhang\*, **Wenrui Li<sup>#</sup>**, Xingtao Wang, Penghong Wang and Xiaopeng Fan. HAFNet: Hybrid Attention Fusion Network for Remote Sensing Pansharpening, Remote Sensing. 2026; 18(3):526. 
-26. Jinyu Guo, Yuejia Li, Guanghui Cheng<sup>#</sup> and **Wenrui Li<sup>#</sup>**. Based-CLIP early fusion transformer for image caption. **Signal, Image and Video Processing**, 19, 112 (2025). https://doi.org/10.1007/s11760-024-03721-0.
-27. Siteng Ma, **Wenrui Li<sup>#</sup>**, Haocheng Tang, Yeyu Chai, Jisheng Chu and Xingtao Wang, "Semantic-Guided Pseudo-Feature Attention Network For Audio-Visual Zero-Shot Learning",  **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2026.
-28. Ziyu Wang, **Wenrui Li<sup>#</sup>**, Hongtao Chen, Jisheng Chu, Hengyu Man, Xiaopeng Fan, "SPIKING TEMPORAL-ENHANCED NETWORK FOR ZERO-SHOT AUDIO-VISUAL LEARNING", **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2026.
-29. Xingtao Wang, Kaixin Wu, Jinyu Zhang, Yuxuan Wang and **Wenrui Li<sup>#</sup>**. "PanoExtend: An omnidirectional image super-resolution method based on spherical expansion", in ACM MM Asia Workshop, 2026.
-30. **Wenrui Li**, Jifei Miao and Guanghui Cheng<sup>#</sup>. "A Jacobi-Like Algorithm for the General Joint Diagonalization Problem with Its Application to Blind Source Separation," **12th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics**, 2019.
+20. Ruyi Zhang, Zhi Zhou, Wenke Quan, **Wenrui Li**, Wangmeng Zuo and Xiaopeng Fan. “ControlScene: Controllable Text-to-3D Scene Generation via Structured Layout Priors,” in **CAAI Transactions on Intelligence Technology** (CAAI-A), 2026.
+21. **Wenrui Li**, Zhengyu Ma, Jinqiao Shi<sup>#</sup> and Xiaopeng Fan. “The style transformer with common knowledge optimization for image text retrieval,” in **IEEE Signal Processing Letter** (SPL), 2023.
+22. **Wenrui Li**, Zhengyu Ma, LiangJian Deng and Xiaopeng Fan<sup>#</sup>. “Modality Fusion Spiking Transformer Network for AudioVisual Zero Shot Learning,” in **IEEE International Conference on Multimedia and Expo** (ICME), Oral, Brisbane, Australia, 2023.
+23. **Wenrui Li** and Xiaopeng Fan<sup>#</sup>. “Image-Text Alignment and Retrieval Using Light-Weight Transformer”, **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2022.
+24. Siteng Ma, Xiaoyu Niu, Haocheng Tang, Zhe Yang, Jisheng Chu and **Wenrui Li**<sup>#</sup>, "Fusion-regularized Alignment Modality-adaptive Audio-Visual Network  for Audio-Visual Zero-Shot Learning", **Neurocomputing**, 2026.
+25. Zhe Yang, **Wenrui Li<sup>#</sup>**, Jingxiu Hou and Guanghui Cheng<sup>#</sup>. Multi-Modal Spiking Tensor Regression Network for Audio-Visual Zero-Shot Learning, **Neurocomputing**, 2025.
+26. Dan Xu\*, Jinyu Zhang\*, **Wenrui Li<sup>#</sup>**, Xingtao Wang, Penghong Wang and Xiaopeng Fan. HAFNet: Hybrid Attention Fusion Network for Remote Sensing Pansharpening, Remote Sensing. 2026; 18(3):526. 
+27. Jinyu Guo, Yuejia Li, Guanghui Cheng<sup>#</sup> and **Wenrui Li<sup>#</sup>**. Based-CLIP early fusion transformer for image caption. **Signal, Image and Video Processing**, 19, 112 (2025). https://doi.org/10.1007/s11760-024-03721-0.
+28. Siteng Ma, **Wenrui Li<sup>#</sup>**, Haocheng Tang, Yeyu Chai, Jisheng Chu and Xingtao Wang, "Semantic-Guided Pseudo-Feature Attention Network For Audio-Visual Zero-Shot Learning",  **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2026.
+29. Ziyu Wang, **Wenrui Li<sup>#</sup>**, Hongtao Chen, Jisheng Chu, Hengyu Man, Xiaopeng Fan, "SPIKING TEMPORAL-ENHANCED NETWORK FOR ZERO-SHOT AUDIO-VISUAL LEARNING", **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP), 2026.
+30. Xingtao Wang, Kaixin Wu, Jinyu Zhang, Yuxuan Wang and **Wenrui Li<sup>#</sup>**. "PanoExtend: An omnidirectional image super-resolution method based on spherical expansion", in ACM MM Asia Workshop, 2026.
+31. **Wenrui Li**, Jifei Miao and Guanghui Cheng<sup>#</sup>. "A Jacobi-Like Algorithm for the General Joint Diagonalization Problem with Its Application to Blind Source Separation," **12th International Congress on Image and Signal Processing, BioMedical Engineering and Informatics**, 2019.
 ——————————————————————————————————————————————————————————————
-31. Rui Zhao, **Wenrui Li**, Lin Zhu, Yajing Zheng, Weisi Lin. "Just Noticeable Difference Modeling for Deep Visual Features", in ICML, 2026.
-32. Yuqian Kuang, **Wenrui Li**, Hongwei Wei, Penghong Wang and Xiaopeng Fan. "Large Pretrained Models with Caption-Supervised Retrieval-Augmented Generation for Dense Video Captioning", in **IEEE TMM**, 2026.
-33. Penghong Wang, Hao Wang, **Wenrui Li**, Hengyu Man, Xin Yue, Xiaopeng Fan and Debin Zhao. "DV-Hop Localization Based on Probability Distance Estimation and Expected Hop Distance Correction", in **IEEE TMC**, 2026.
-34. Jisheng Chu, **Wenrui Li**, Xingtao Wang<sup>#</sup>, Ning Kanglin, Yidan Lu and Xiaopeng Fan. "Digging into Intrinsic Contextual Information for High-fidelity 3D Point Cloud Completion", in **AAAI**, 2025.
-35. Zhitao Wang, Hengyu Man<sup>#</sup>, **Wenrui Li**, Xingtao Wang, Xiaopeng Fan, Debin Zhao. "T-GVC: Trajectory-Guided Generative Video Coding at Ultra-Low Bitrates", in **AAAI**, 2026.
-36. Han Liu, Hengyu Man<sup>#</sup>, Xingtao Wang, **Wenrui Li**, Debin Zhao. "MRT: Learning Compact Representations with Mixed RWKV-Transformer for Extreme Image Compression", in **AAAI**, 2026.
-37. Haonan Zheng, Xinyang Deng<sup>#</sup>, Wen Jiang, and **Wenrui Li**, “A Unified Understanding of Adversarial Vulnerability Regarding Unimodal Models and Vision-Language Pre-training Models” in **ACM International Conference on Multimedia**, 2024.
-38. Haonan Zheng, Wen Jiang<sup>#</sup>, Xinyang Deng and **Wenrui Li**, “Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models”, in **ACM International Conference on Multimedia**, 2024.
-39. P. Wang, X. Wang, **W. Li**, X. Fan<sup>#</sup> and D. Zhao. 2024. “DV-Hop Localization Based On Distance Estimation Using Multi-Node and Hop Loss in IoT” in **IEEE Internet of Things Journal** (IEEE IoTJ),doi: 10.1109/ JIOT.2024.3404492.
-40. Rui Zhao, Jiyuan Zhang, Yanchen Dong, **Wenrui Li** and Yajing Zheng<sup>#</sup>, "Spike Camera Image Reconstruction Based on an Efficient Spiking Transformer", in ACM MM Asia Workshop, 2026.
-41. Hao Wang, **Wenrui Li**, Penghong Wang, Xianqi Zhang and Xiaopeng Fan<sup>#</sup>, "Hierarchical Neural Skill-Based Meta-Reinforcement Learning for Efficient Adaptability in Robotic Manipulation Tasks", IEEE SPL, 2026.
-42. Dongjie Zhou，Chang Liu，Jiajun Zhu，**Wenrui Li** ，Yong Wang<sup>#</sup>，Xiaopeng Fan<sup>#</sup>, HymNet: A Hybrid Multi-Granularity Perception Network for Small Target Detection, IEEE JSTARS, 2026.
-43. Kanglin Ning, Yiran Zhao, **Wenrui Li**, Shaoru Sun, Xingtao Wang, Xiaopeng Fan, "Towards Accurate Single Panoramic 3D Detection: A Semantic Gaussian Centric Approach",2026, in IEEE International Conference on Multimedia and Expo.
-44. M. Guo, **W. Li**, C. Wang, Y. Ge and C. Wang<sup>#</sup>. 2024. “SMILE: Spiking Multi-modal Interactive Label-Guided Enhancement Network for Emotion Recognition,” 2024, in **IEEE International Conference on Multimedia and Expo**.
-45. Yuchuan Feng, Jihang Jiang, Jie Ren, Ruotong Li<sup>#</sup>, **Wenrui Li** and Xiaopeng Fan. "Text-Guided Editable 3D City Scene Generation," 2025, in **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP).
-46. JianXiang Luo, Guanghui Cheng, Junyi Hu, **Wenrui Li**. "DYNAMICAL ISOMETRY BASED RIGOROUS FAIR NEURAL ARCHITECTURE SEARCH," 2026, in **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP).
-47. Jifei Miao, Guanghui Cheng<sup>#</sup>, **Wenrui Li** and Gong Zhang. “Non-orthogonal approximate joint diagonalization of non-Hermitian matrices in the least-squares sense,” **Neurocomputing**, 2019.
-48. Jifei Miao, Guanghui Cheng<sup>#</sup>, **Wenrui Li** and Eric Moreau. “A unitary joint diagonalization algorithm for nonsymmetric higher‐order tensors based on Givens‐like rotations,” **Numerical Linear Algebra with Applications**, 2020.
+32. Rui Zhao, **Wenrui Li**, Lin Zhu, Yajing Zheng, Weisi Lin. "Just Noticeable Difference Modeling for Deep Visual Features", in ICML, 2026.
+33. Yuqian Kuang, **Wenrui Li**, Hongwei Wei, Penghong Wang and Xiaopeng Fan. "Large Pretrained Models with Caption-Supervised Retrieval-Augmented Generation for Dense Video Captioning", in **IEEE TMM**, 2026.
+34. Penghong Wang, Hao Wang, **Wenrui Li**, Hengyu Man, Xin Yue, Xiaopeng Fan and Debin Zhao. "DV-Hop Localization Based on Probability Distance Estimation and Expected Hop Distance Correction", in **IEEE TMC**, 2026.
+35. Jisheng Chu, **Wenrui Li**, Xingtao Wang<sup>#</sup>, Ning Kanglin, Yidan Lu and Xiaopeng Fan. "Digging into Intrinsic Contextual Information for High-fidelity 3D Point Cloud Completion", in **AAAI**, 2025.
+36. Zhitao Wang, Hengyu Man<sup>#</sup>, **Wenrui Li**, Xingtao Wang, Xiaopeng Fan, Debin Zhao. "T-GVC: Trajectory-Guided Generative Video Coding at Ultra-Low Bitrates", in **AAAI**, 2026.
+37. Han Liu, Hengyu Man<sup>#</sup>, Xingtao Wang, **Wenrui Li**, Debin Zhao. "MRT: Learning Compact Representations with Mixed RWKV-Transformer for Extreme Image Compression", in **AAAI**, 2026.
+38. Haonan Zheng, Xinyang Deng<sup>#</sup>, Wen Jiang, and **Wenrui Li**, “A Unified Understanding of Adversarial Vulnerability Regarding Unimodal Models and Vision-Language Pre-training Models” in **ACM International Conference on Multimedia**, 2024.
+39. Haonan Zheng, Wen Jiang<sup>#</sup>, Xinyang Deng and **Wenrui Li**, “Sample-agnostic Adversarial Perturbation for Vision-Language Pre-training Models”, in **ACM International Conference on Multimedia**, 2024.
+40. P. Wang, X. Wang, **W. Li**, X. Fan<sup>#</sup> and D. Zhao. 2024. “DV-Hop Localization Based On Distance Estimation Using Multi-Node and Hop Loss in IoT” in **IEEE Internet of Things Journal** (IEEE IoTJ),doi: 10.1109/ JIOT.2024.3404492.
+41. Rui Zhao, Jiyuan Zhang, Yanchen Dong, **Wenrui Li** and Yajing Zheng<sup>#</sup>, "Spike Camera Image Reconstruction Based on an Efficient Spiking Transformer", in ACM MM Asia Workshop, 2026.
+42. Hao Wang, **Wenrui Li**, Penghong Wang, Xianqi Zhang and Xiaopeng Fan<sup>#</sup>, "Hierarchical Neural Skill-Based Meta-Reinforcement Learning for Efficient Adaptability in Robotic Manipulation Tasks", IEEE SPL, 2026.
+43. Dongjie Zhou，Chang Liu，Jiajun Zhu，**Wenrui Li** ，Yong Wang<sup>#</sup>，Xiaopeng Fan<sup>#</sup>, HymNet: A Hybrid Multi-Granularity Perception Network for Small Target Detection, IEEE JSTARS, 2026.
+44. Kanglin Ning, Yiran Zhao, **Wenrui Li**, Shaoru Sun, Xingtao Wang, Xiaopeng Fan, "Towards Accurate Single Panoramic 3D Detection: A Semantic Gaussian Centric Approach",2026, in IEEE International Conference on Multimedia and Expo.
+45. M. Guo, **W. Li**, C. Wang, Y. Ge and C. Wang<sup>#</sup>. 2024. “SMILE: Spiking Multi-modal Interactive Label-Guided Enhancement Network for Emotion Recognition,” 2024, in **IEEE International Conference on Multimedia and Expo**.
+46. Yuchuan Feng, Jihang Jiang, Jie Ren, Ruotong Li<sup>#</sup>, **Wenrui Li** and Xiaopeng Fan. "Text-Guided Editable 3D City Scene Generation," 2025, in **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP).
+47. JianXiang Luo, Guanghui Cheng, Junyi Hu, **Wenrui Li**. "DYNAMICAL ISOMETRY BASED RIGOROUS FAIR NEURAL ARCHITECTURE SEARCH," 2026, in **IEEE International Conference on Acoustics, Speech and Signal Processing** (ICASSP).
+48. Jifei Miao, Guanghui Cheng<sup>#</sup>, **Wenrui Li** and Gong Zhang. “Non-orthogonal approximate joint diagonalization of non-Hermitian matrices in the least-squares sense,” **Neurocomputing**, 2019.
+49. Jifei Miao, Guanghui Cheng<sup>#</sup>, **Wenrui Li** and Eric Moreau. “A unitary joint diagonalization algorithm for nonsymmetric higher‐order tensors based on Givens‐like rotations,” **Numerical Linear Algebra with Applications**, 2020.
 
 
 # 🎖 Selected Honors and Awards
@@ -141,6 +143,10 @@ Email:liwr@hit.edu.cn/liwr618@163.com
 - *2017.09 - 2021.06*, University of Electronic Science and Technology of China, Bachelor. 
 
 # 📕 Projects
+- **Project Leader**: Multimodal Hierarchical Fusion and Generalizable Reasoning for
+Open-World 3D Understanding, 2027.01-2029.12, 国家自然科学基金青年项目(C类).
+- **Project Leader**: Research on Four-dimensional Scene Representation, Generation and Human-Machine Swarm Intelligence Collaborative Methods for Extreme Lunar Environments, 2027.01-2028.12, 博士后国资计划（B档）.
+- - **Project Leader**: Multimodal fusion of 3D machine vision And generalized understanding, 2027.01-2028.12, 中国博后面上.
 - **Project Leader**: 2D/3D Image and Graphics Alignment, Fusion, and Perception-Based Collaborative Interaction System supported by National Natural Science Foundation of China, 2025.01-2027.12, 国家自然科学基金青年学生基础研究项目(博士研究生).
 - **Project Leader**: “Lingjing Construction” — a Digital Twin 3D Virtual Content Industrialization Project （灵境构筑”数字孪生三维虚拟内容产业化项目） supported by Entrepreneurship-Driven Innovative Talent Support Program of the Harbin Institute of Technology, Suzhou Research Institute. （“创业驱动的创新人才托举工程”专项计划）.
 - **Project Leader**: Trusted multimodal alignment fusion and transmission supported by Fundamental Research Funds for the Central Universities, 2024.08-2025.08, 哈尔滨工业大学点子基金. 
