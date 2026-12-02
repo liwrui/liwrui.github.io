@@ -94,9 +94,9 @@ Email:liwr@hit.edu.cn/liwr618@163.com
 17. Yeyu Chai, Wei Han, Haoyu Zhuang, Rui Zhao, **Wenrui Li<sup>#</sup>**, Xiaopeng Fan , "Dynamic Masked Mixture-of-Experts with Sparse-Constrained Reinforcement Learning for Video Temporal Grounding", in **ACM International Conference on Multimedia** (ACM MM), 2026.
 18. RunLin Yu*, Yipu Gong*, **Wenrui Li<sup>#</sup>**, Aiwen Sun, Mengren Zheng, "Discrepancy-Aware Attention Network for Enhanced Audio-Visual Zero-Shot Learning", in **ACM International Conference on Multimedia** (ACM MM), 2025.
 19. Zhe Yang, **Wenrui Li<sup>#</sup>** and Guanghui Cheng<sup>#</sup>. “SHMamba: Structured Hyperbolic State Space Model for Audio-Visual Question Answering”, **IEEE Transactions on Audio, Speech and Language Processing** (T-ASL), 2025.
-20. Zhe Yang, **Wenrui Li<sup>#</sup>**, Hongtao Chen, Hengyu Man, Xingtao Wang, Xiaopeng Fan. "Redundancy-Aware Regulation for Balanced Multimodal Learning", **AAAI**, 2026.
-21. Yeyu Chai, **Wenrui Li<sup>#</sup>**, Rui Zhao, shengwei tian, Hengyu Man, Xiaopeng Fan. "HEROS: Hierarchical Semantic Forest with Hyperbolic Multi-view Salience-aware Aggregation Network for Text-3D Heritage Retrieval", **AAAI**, 2026.
-22. Hu Zitong*, **Wenrui Li\***, shengwei tian, Kui Jiang, Boyun Li, Jiantao Zhou, Xiaopeng Fan. "PFE-Net: A Dual-Branch Physics-Constrained Frequency Enhancement Network for Underwater Image Enhancement", **AAAI**, 2026.
+20. Zhe Yang, **Wenrui Li<sup>#</sup>**, Hongtao Chen, Hengyu Man, Xingtao Wang, Xiaopeng Fan. "Redundancy-Aware Regulation for Balanced Multimodal Learning", **AAAI**, 2027.
+21. Yeyu Chai, **Wenrui Li<sup>#</sup>**, Rui Zhao, shengwei tian, Hengyu Man, Xiaopeng Fan. "HEROS: Hierarchical Semantic Forest with Hyperbolic Multi-view Salience-aware Aggregation Network for Text-3D Heritage Retrieval", **AAAI**, 2027.
+22. Hu Zitong*, **Wenrui Li\***, shengwei tian, Kui Jiang, Boyun Li, Jiantao Zhou, Xiaopeng Fan. "PFE-Net: A Dual-Branch Physics-Constrained Frequency Enhancement Network for Underwater Image Enhancement", **AAAI**, 2027.
 23. Ruyi Zhang, Zhi Zhou, Wenke Quan, **Wenrui Li**, Wangmeng Zuo and Xiaopeng Fan. “ControlScene: Controllable Text-to-3D Scene Generation via Structured Layout Priors,” in **CAAI Transactions on Intelligence Technology** (CAAI-A), 2026.
 24. **Wenrui Li**, Zhengyu Ma, Jinqiao Shi<sup>#</sup> and Xiaopeng Fan. “The style transformer with common knowledge optimization for image text retrieval,” in **IEEE Signal Processing Letter** (SPL), 2023.
 25. **Wenrui Li**, Zhengyu Ma, LiangJian Deng and Xiaopeng Fan<sup>#</sup>. “Modality Fusion Spiking Transformer Network for AudioVisual Zero Shot Learning,” in **IEEE International Conference on Multimedia and Expo** (ICME), Oral, Brisbane, Australia, 2023.
@@ -112,7 +112,7 @@ Email:liwr@hit.edu.cn/liwr618@163.com
 ——————————————————————————————————————————————————————————————
 35. Rui Zhao, **Wenrui Li**, Lin Zhu, Yajing Zheng, Weisi Lin#. "Just Noticeable Difference Modeling for Deep Visual Features", in ICML, 2026.
 36. Yuqian Kuang, **Wenrui Li**, Hongwei Wei, Penghong Wang and Xiaopeng Fan#. "Large Pretrained Models with Caption-Supervised Retrieval-Augmented Generation for Dense Video Captioning", in **IEEE TMM**, 2026.
-37. Fucheng Cai, **Wenrui Li**, Xuehui Yu, Rui Li, Chenglei Wu, Xiaopeng Fan#. "Lift Robot Memory from Appearance to Geometry: Geometric Event Memory for Vision-Language-Action Models", in **IEEE TMM**, 2026.
+37. Fucheng Cai, **Wenrui Li**, Xuehui Yu, Rui Li, Chenglei Wu, Xiaopeng Fan#. "Lift Robot Memory from Appearance to Geometry: Geometric Event Memory for Vision-Language-Action Models", in **AAAI**, 2027.
 38. Penghong Wang, Hao Wang, **Wenrui Li**, Hengyu Man, Xin Yue, Xiaopeng Fan and Debin Zhao. "DV-Hop Localization Based on Probability Distance Estimation and Expected Hop Distance Correction", in **IEEE TMC**, 2026.
 39. Jisheng Chu, **Wenrui Li**, Xingtao Wang<sup>#</sup>, Ning Kanglin, Yidan Lu and Xiaopeng Fan. "Digging into Intrinsic Contextual Information for High-fidelity 3D Point Cloud Completion", in **AAAI**, 2025.
 40. Zhitao Wang, Hengyu Man<sup>#</sup>, **Wenrui Li**, Xingtao Wang, Xiaopeng Fan, Debin Zhao. "T-GVC: Trajectory-Guided Generative Video Coding at Ultra-Low Bitrates", in **AAAI**, 2026.
