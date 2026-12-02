@@ -21,7 +21,7 @@ Wenrui Li is currently an Associate Professor at the School of Computing, Harbin
 
 Email:liwr@hit.edu.cn/liwr618@163.com
 
-I am actively recruiting Ph.D. and Master's students, and welcome undergraduate research interns.
+**<font color='red'>I am actively recruiting Ph.D. and Master's students, and welcome undergraduate research interns.</font>**
 
 Master's students: Priority will be given to those aspiring to pursue a Ph.D. Research internships and CSC opportunities are supported, provided that consistent research progress and output are maintained.
 
