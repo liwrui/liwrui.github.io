@@ -21,7 +21,19 @@ Wenrui Li is currently an Associate Professor at the School of Computing, Harbin
 
 Email:liwr@hit.edu.cn/liwr618@163.com
 
-**<font color='red'>Self-motivated students are welcome to join my research group. Please feel free to contact me.</font>**
+I am actively recruiting Ph.D. and Master's students, and welcome undergraduate research interns.
+
+Master's students: Priority will be given to those aspiring to pursue a Ph.D. Research internships and CSC opportunities are supported, provided that consistent research progress and output are maintained.
+
+Ph.D. students: Full support will be provided for research internships and international joint Ph.D. training through CSC or other programs.
+
+Research Interests:
+
+1. Embodied Foundation Models
+2. Low-Level Vision/ Multimedia
+3. World Models
+
+**<font color='red'>Self-motivated students are welcome to join my research group. Please feel free to contact me. (liwr618@163.com)</font>**
 
 [填写问卷](https://v.wjx.cn/vm/QxVPs5e.aspx)
 [中文主页](https://homepage.hit.edu.cn/liwenrui?lang=zh)
