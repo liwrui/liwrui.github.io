@@ -41,6 +41,7 @@ Research Interests:
 [中文主页](https://homepage.hit.edu.cn/liwenrui?lang=zh)
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 I have been awarded a research grant from the China Space Foundation, 中国航天基金会2026年度“高校航天前沿领域人才创新计划”: High-Precision Autonomous Perception and Adaptive Adjustment of Large Space Antennas in Orbit from 2027.01-2028.12!
 - *2026.12*: &nbsp;🎉🎉 Four papers have been accepted by **AAAI**, two as corresponding author! Congratulations to Zhe, Yeyu, Fucheng, Zitong!
 - *2026.10*: &nbsp;🎉🎉 One collaborative paper has been accepted by **ISPRS J. Photogramm. Remote Sens**! Congratulations to Yuanhang!
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted by **CAAI Transactions on Intelligence Technology （CAAI-A）** as corresponding author!
@@ -165,12 +166,13 @@ Research Interests:
 - *2017.09 - 2021.06*, University of Electronic Science and Technology of China, Bachelor. 
 
 # 📕 Projects
+- **Project Leader**: 2D/3D Image and Graphics Alignment, Fusion, and Perception-Based Collaborative Interaction System supported by National Natural Science Foundation of China, 2025.01-2027.12, 国家自然科学基金青年学生基础研究项目(博士研究生).
 - **Project Leader**: Multimodal Hierarchical Fusion and Generalizable Reasoning for
 Open-World 3D Understanding, 2027.01-2029.12, 国家自然科学基金青年项目(C类).
 - **Project Leader**: Research on Four-dimensional Scene Representation, Generation and Human-Machine Swarm Intelligence Collaborative Methods for Extreme Lunar Environments, 2027.01-2028.12, 博士后国资计划（B档）.
-- - **Project Leader**: Multimodal fusion of 3D machine vision And generalized understanding, 2027.01-2028.12, 中国博后面上.
-- - **Project Leader**: A large-scale dynamic scene model facing the lunar sphere and the collective intelligence of humans and machines Research on collaborative methods 2027.01-2028.12, 黑龙江省博士后面上项目.
-- **Project Leader**: 2D/3D Image and Graphics Alignment, Fusion, and Perception-Based Collaborative Interaction System supported by National Natural Science Foundation of China, 2025.01-2027.12, 国家自然科学基金青年学生基础研究项目(博士研究生).
+- **Project Leader**: Multimodal fusion of 3D machine vision And generalized understanding, 2027.01-2028.12, 中国博后面上.
+- **Project Leader**: A large-scale dynamic scene model facing the lunar sphere and the collective intelligence of humans and machines Research on collaborative methods 2027.01-2028.12, 黑龙江省博士后面上项目.
+- **Project Leader**: High-Precision Autonomous Perception and Adaptive Adjustment of Large Space Antennas in Orbit, 2027.01-2028.12, 中国航天基金会2026年度“高校航天前沿领域人才创新计划”.
 - **Project Leader**: “Lingjing Construction” — a Digital Twin 3D Virtual Content Industrialization Project （灵境构筑”数字孪生三维虚拟内容产业化项目） supported by Entrepreneurship-Driven Innovative Talent Support Program of the Harbin Institute of Technology, Suzhou Research Institute. （“创业驱动的创新人才托举工程”专项计划）.
 - **Project Leader**: Trusted multimodal alignment fusion and transmission supported by Fundamental Research Funds for the Central Universities, 2024.08-2025.08, 哈尔滨工业大学点子基金. 
  
