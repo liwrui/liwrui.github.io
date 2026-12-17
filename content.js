@@ -1,6 +1,8 @@
 // News entries use YYYY-MM, English, Chinese and an optional source link.
 // Asterisks highlight names. Keep the most recent entries first.
 const updates = [
+["2026-12", "I’ve been selected as an Area Chair for *ACM MM 2027*.", "我获选担任 *ACM MM 2027* 领域主席（Area Chair，AC）。"],
+["2026-12", "I will chair the *ICME 2027* special session “Action-Centric Multimodal Intelligence for Embodied Agents: Perception, World Modeling, and Interaction”.", "我将担任 *ICME 2027* 专题分会主席，主办 “Action-Centric Multimodal Intelligence for Embodied Agents: Perception, World Modeling, and Interaction”。"],
 ["2026-12","The *China Space Foundation* will fund my research on sensing and adjusting large antennas in orbit.","获*中国航天基金会*高校航天前沿领域人才创新计划资助，开展大型空间天线在轨感知与自适应调整研究。"],
 ["2026-12","Four papers accepted at *AAAI 2027*, including two as corresponding author.","4 篇论文被 *AAAI 2027* 录用，其中 2 篇为通信作者论文。"],
 ["2026-10","Our paper on 3D urban reconstruction was accepted by the *ISPRS Journal of Photogrammetry and Remote Sensing*.","城市三维重建工作被 *ISPRS Journal of Photogrammetry and Remote Sensing* 录用。"],
@@ -48,16 +50,4 @@ const updates = [
 ["2024-02","Our paper on spiking wireless communication for food recognition was accepted by *IEEE TMM*.","面向食品识别的脉冲无线通信工作被 *IEEE TMM* 录用。"],
 ["2023-10","I received the *National Scholarship* for doctoral students.","获博士研究生*国家奖学金*。"],
 ["2023-08","Two first-author papers were accepted at *ACM Multimedia 2023*.","2 篇第一作者论文被 *ACM Multimedia 2023* 录用。"]
-];
-
-// These are short descriptions of the projects, not the full grant titles.
-const projects = [
-["2027–2029","Open-world 3D understanding through multimodal fusion and reasoning","面向开放世界三维理解的多模态层次融合与泛化推理","NSFC Young Scientists Fund, Category C","国家自然科学基金青年科学基金项目（C 类）","city"],
-["2027–2028","Autonomous sensing and adaptive adjustment of large space antennas in orbit","大型空间天线在轨高精度自主感知与自适应调整研究","China Space Foundation","中国航天基金会高校航天前沿领域人才创新计划","orbit"],
-["2027–2028","4D scene generation and human–machine collaboration in extreme lunar environments","极端月面环境下的四维场景表征、生成与人机群智协同","National Postdoctoral Researcher Support Program, Category B","国家资助博士后研究人员计划（B 档）","moon"],
-["2027–2028","Multimodal fusion and generalization in 3D machine vision","三维机器视觉多模态融合与泛化理解","China Postdoctoral Science Foundation, General Program","中国博士后科学基金面上项目"],
-["2027–2028","Large-scale dynamic lunar scene modeling and human–machine collaboration","面向月面的大规模动态场景建模与人机群智协同","Heilongjiang Provincial Postdoctoral General Program","黑龙江省博士后面上项目"],
-["2025–2027","Alignment, fusion and interactive perception of 2D images and 3D graphics","二维图像与三维图形对齐、融合及感知协同交互","NSFC Basic Research Program for Young Students (Doctoral Students)","国家自然科学基金青年学生基础研究项目（博士研究生）"],
-["2025","Lingjing Construction, a digital twin project for 3D content creation","灵境构筑，数字孪生三维虚拟内容产业化项目","HIT Suzhou Research Institute, entrepreneurship program awarded in 2025","哈尔滨工业大学苏州研究院创业驱动的创新人才托举工程，2025 年获批"],
-["2024–2025","Trustworthy multimodal alignment, fusion and transmission","可信多模态对齐、融合与传输","HIT Idea Fund","哈尔滨工业大学点子基金"]
 ];

@@ -1,7 +1,8 @@
-// ref is the permanent, visible paper number. id matches the original homepage.
+// ref preserves existing page anchors. id is the permanent publication number; area sets the research track.
 const papers = [
   {
     "ref": "A01",
+    "area": "C",
     "id": 9,
     "year": 2026,
     "venue": "IEEE TMM",
@@ -10,6 +11,7 @@ const papers = [
   },
   {
     "ref": "A02",
+    "area": "C",
     "id": 22,
     "year": 2027,
     "venue": "AAAI",
@@ -18,6 +20,7 @@ const papers = [
   },
   {
     "ref": "A03",
+    "area": "A",
     "id": 7,
     "year": 2024,
     "venue": "IEEE TMM",
@@ -26,6 +29,7 @@ const papers = [
   },
   {
     "ref": "A04",
+    "area": "C",
     "id": 29,
     "year": 2026,
     "venue": "Remote Sensing",
@@ -35,6 +39,7 @@ const papers = [
   },
   {
     "ref": "A05",
+    "area": "C",
     "id": 33,
     "year": 2026,
     "venue": "ACM MM Asia Workshop",
@@ -43,6 +48,7 @@ const papers = [
   },
   {
     "ref": "A06",
+    "area": "A",
     "id": 34,
     "year": 2019,
     "venue": "CISP-BMEI",
@@ -51,6 +57,7 @@ const papers = [
   },
   {
     "ref": "A07",
+    "area": "C",
     "id": 35,
     "year": 2026,
     "venue": "ICML",
@@ -59,6 +66,7 @@ const papers = [
   },
   {
     "ref": "A08",
+    "area": "A",
     "id": 40,
     "year": 2026,
     "venue": "AAAI",
@@ -67,6 +75,7 @@ const papers = [
   },
   {
     "ref": "A09",
+    "area": "A",
     "id": 41,
     "year": 2026,
     "venue": "AAAI",
@@ -75,6 +84,7 @@ const papers = [
   },
   {
     "ref": "A10",
+    "area": "A",
     "id": 47,
     "year": 2026,
     "venue": "ACM MM Asia Workshop",
@@ -83,6 +93,7 @@ const papers = [
   },
   {
     "ref": "A11",
+    "area": "C",
     "id": 49,
     "year": 2026,
     "venue": "IEEE JSTARS",
@@ -91,6 +102,7 @@ const papers = [
   },
   {
     "ref": "A12",
+    "area": "A",
     "id": 53,
     "year": 2026,
     "venue": "ICASSP",
@@ -99,6 +111,7 @@ const papers = [
   },
   {
     "ref": "A13",
+    "area": "A",
     "id": 54,
     "year": 2019,
     "venue": "Neurocomputing",
@@ -107,6 +120,7 @@ const papers = [
   },
   {
     "ref": "A14",
+    "area": "A",
     "id": 55,
     "year": 2020,
     "venue": "Numerical Linear Algebra with Applications",
@@ -115,6 +129,7 @@ const papers = [
   },
   {
     "ref": "B01",
+    "area": "C",
     "id": 1,
     "year": 2026,
     "venue": "IEEE TPAMI",
@@ -126,6 +141,7 @@ const papers = [
   },
   {
     "ref": "B02",
+    "area": "B",
     "id": 4,
     "year": 2026,
     "venue": "IEEE TIP",
@@ -135,6 +151,7 @@ const papers = [
   },
   {
     "ref": "B03",
+    "area": "A",
     "id": 2,
     "year": 2024,
     "venue": "IEEE TIP",
@@ -146,6 +163,7 @@ const papers = [
   },
   {
     "ref": "B04",
+    "area": "A",
     "id": 3,
     "year": 2025,
     "venue": "IEEE TIP",
@@ -156,6 +174,7 @@ const papers = [
   },
   {
     "ref": "B05",
+    "area": "B",
     "id": 5,
     "year": 2024,
     "venue": "IEEE TCSVT",
@@ -165,6 +184,7 @@ const papers = [
   },
   {
     "ref": "B06",
+    "area": "A",
     "id": 6,
     "year": 2026,
     "venue": "SCIENTIA SINICA Informationis",
@@ -173,6 +193,7 @@ const papers = [
   },
   {
     "ref": "B07",
+    "area": "A",
     "id": 10,
     "year": 2023,
     "venue": "IEEE TCSVT",
@@ -182,6 +203,7 @@ const papers = [
   },
   {
     "ref": "B08",
+    "area": "A",
     "id": 11,
     "year": 2025,
     "venue": "IEEE TCSVT",
@@ -192,6 +214,7 @@ const papers = [
   },
   {
     "ref": "B09",
+    "area": "B",
     "id": 15,
     "year": 2023,
     "venue": "ACM MM",
@@ -200,6 +223,7 @@ const papers = [
   },
   {
     "ref": "B10",
+    "area": "A",
     "id": 16,
     "year": 2023,
     "venue": "ACM MM",
@@ -208,6 +232,7 @@ const papers = [
   },
   {
     "ref": "B11",
+    "area": "C",
     "id": 17,
     "year": 2026,
     "venue": "ACM MM",
@@ -216,6 +241,7 @@ const papers = [
   },
   {
     "ref": "B12",
+    "area": "B",
     "id": 18,
     "year": 2025,
     "venue": "ACM MM",
@@ -225,6 +251,7 @@ const papers = [
   },
   {
     "ref": "B13",
+    "area": "B",
     "id": 19,
     "year": 2025,
     "venue": "IEEE TASLP",
@@ -233,6 +260,7 @@ const papers = [
   },
   {
     "ref": "B14",
+    "area": "B",
     "id": 20,
     "year": 2027,
     "venue": "AAAI",
@@ -241,6 +269,7 @@ const papers = [
   },
   {
     "ref": "B15",
+    "area": "B",
     "id": 24,
     "year": 2023,
     "venue": "IEEE SPL",
@@ -249,6 +278,7 @@ const papers = [
   },
   {
     "ref": "B16",
+    "area": "A",
     "id": 25,
     "year": 2023,
     "venue": "ICME",
@@ -258,6 +288,7 @@ const papers = [
   },
   {
     "ref": "B17",
+    "area": "B",
     "id": 26,
     "year": 2022,
     "venue": "ICASSP",
@@ -266,6 +297,7 @@ const papers = [
   },
   {
     "ref": "B18",
+    "area": "B",
     "id": 27,
     "year": 2026,
     "venue": "Neurocomputing",
@@ -274,6 +306,7 @@ const papers = [
   },
   {
     "ref": "B19",
+    "area": "A",
     "id": 28,
     "year": 2025,
     "venue": "Neurocomputing",
@@ -282,6 +315,7 @@ const papers = [
   },
   {
     "ref": "B20",
+    "area": "B",
     "id": 30,
     "year": 2025,
     "venue": "Signal, Image and Video Processing",
@@ -291,6 +325,7 @@ const papers = [
   },
   {
     "ref": "B21",
+    "area": "B",
     "id": 31,
     "year": 2026,
     "venue": "ICASSP",
@@ -299,6 +334,7 @@ const papers = [
   },
   {
     "ref": "B22",
+    "area": "A",
     "id": 32,
     "year": 2026,
     "venue": "ICASSP",
@@ -307,6 +343,7 @@ const papers = [
   },
   {
     "ref": "B23",
+    "area": "C",
     "id": 36,
     "year": 2026,
     "venue": "IEEE TMM",
@@ -315,6 +352,7 @@ const papers = [
   },
   {
     "ref": "B24",
+    "area": "B",
     "id": 42,
     "year": 2024,
     "venue": "ACM MM",
@@ -323,6 +361,7 @@ const papers = [
   },
   {
     "ref": "B25",
+    "area": "B",
     "id": 43,
     "year": 2024,
     "venue": "ACM MM",
@@ -331,6 +370,7 @@ const papers = [
   },
   {
     "ref": "B26",
+    "area": "A",
     "id": 51,
     "year": 2024,
     "venue": "ICME",
@@ -339,6 +379,7 @@ const papers = [
   },
   {
     "ref": "C01",
+    "area": "B",
     "id": 12,
     "year": 2026,
     "venue": "AAAI",
@@ -351,6 +392,7 @@ const papers = [
   },
   {
     "ref": "C02",
+    "area": "B",
     "id": 21,
     "year": 2027,
     "venue": "AAAI",
@@ -359,6 +401,7 @@ const papers = [
   },
   {
     "ref": "C03",
+    "area": "C",
     "id": 8,
     "year": 2026,
     "venue": "IEEE TMM",
@@ -371,6 +414,7 @@ const papers = [
   },
   {
     "ref": "C04",
+    "area": "C",
     "id": 13,
     "year": 2025,
     "venue": "AAAI",
@@ -381,6 +425,7 @@ const papers = [
   },
   {
     "ref": "C05",
+    "area": "B",
     "id": 14,
     "year": 2025,
     "venue": "AAAI",
@@ -389,6 +434,7 @@ const papers = [
   },
   {
     "ref": "C06",
+    "area": "C",
     "id": 23,
     "year": 2026,
     "venue": "CAAI Transactions on Intelligence Technology",
@@ -397,6 +443,7 @@ const papers = [
   },
   {
     "ref": "C07",
+    "area": "C",
     "id": 37,
     "year": 2027,
     "venue": "AAAI",
@@ -405,6 +452,7 @@ const papers = [
   },
   {
     "ref": "C08",
+    "area": "C",
     "id": 38,
     "year": 2026,
     "venue": "IEEE TMC",
@@ -413,6 +461,7 @@ const papers = [
   },
   {
     "ref": "C09",
+    "area": "C",
     "id": 39,
     "year": 2025,
     "venue": "AAAI",
@@ -421,6 +470,7 @@ const papers = [
   },
   {
     "ref": "C10",
+    "area": "C",
     "id": 44,
     "year": 2024,
     "venue": "IEEE IoTJ",
@@ -430,6 +480,7 @@ const papers = [
   },
   {
     "ref": "C11",
+    "area": "C",
     "id": 45,
     "year": 2026,
     "venue": "CAAI Transactions on Intelligent Systems",
@@ -438,6 +489,7 @@ const papers = [
   },
   {
     "ref": "C12",
+    "area": "C",
     "id": 46,
     "year": 2026,
     "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
@@ -446,6 +498,7 @@ const papers = [
   },
   {
     "ref": "C13",
+    "area": "C",
     "id": 48,
     "year": 2026,
     "venue": "IEEE SPL",
@@ -454,6 +507,7 @@ const papers = [
   },
   {
     "ref": "C14",
+    "area": "C",
     "id": 50,
     "year": 2026,
     "venue": "ICME",
@@ -462,6 +516,7 @@ const papers = [
   },
   {
     "ref": "C15",
+    "area": "C",
     "id": 52,
     "year": 2025,
     "venue": "ICASSP",
@@ -469,3 +524,19 @@ const papers = [
     "authors": "Yuchuan Feng, Jihang Jiang, Jie Ren, Ruotong Li#, Wenrui Li, Xiaopeng Fan"
   }
 ];
+
+// Venue labels use CCF (7th edition), CCF Chinese journal tiers (2025),
+// and the 2025 CAS broad-subject zones. Workshops have their own entries.
+const venueRanks = {
+  'AAAI': ['CCF-A'], 'ACM MM': ['CCF-A'], 'ICML': ['CCF-A'],
+  'IEEE TPAMI': ['CCF-A', 'CAS1'], 'IEEE TIP': ['CCF-A', 'CAS1'], 'IEEE TMC': ['CCF-A', 'CAS1'], 'IEEE TMM': ['CCF-A', 'CAS1'],
+  'IEEE TCSVT': ['CAS1', 'CCF-B'], 'CAAI Transactions on Intelligence Technology': ['CAS1'],
+  'ISPRS Journal of Photogrammetry and Remote Sensing': ['CAS1'],
+  'SCIENTIA SINICA Informationis': ['CCF-T1'],
+  'ICASSP': ['CCF-B'], 'ICME': ['CCF-B'], 'IEEE TASLP': ['CCF-B'],
+  'CAAI Transactions on Intelligent Systems': ['CCF-T2'],
+  'IEEE IoTJ': ['CAS2', 'CCF-C'], 'Remote Sensing': ['CAS2'], 'IEEE JSTARS': ['CAS2'],
+  'Neurocomputing': ['CCF-C', 'CAS2'], 'IEEE SPL': ['CCF-C', 'CAS3'],
+  'Numerical Linear Algebra with Applications': ['CAS3'],
+  'Signal, Image and Video Processing': ['CAS4']
+};
