@@ -207,7 +207,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&expanded($('menu'))
 const anchors=Array.from($('nav').querySelectorAll('a'));
 function highlight(){
  const last=scrollY+innerHeight>=document.documentElement.scrollHeight-3;
- const active=last?anchors.at(-1):anchors.filter(a=>$(a.hash.slice(1)).getBoundingClientRect().top<155).at(-1)||anchors[0];
+ const active=scrollY<=0?anchors[0]:last?anchors.at(-1):anchors.filter(a=>$(a.hash.slice(1)).getBoundingClientRect().top<155).at(-1)||anchors[0];
  anchors.forEach(a=>{if(a===active) a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
 }
 window.addEventListener('scroll',highlight,{passive:true});

@@ -394,3 +394,29 @@ article .meta .rank-a{background:#963048;border-color:#963048;color:#fff;font-we
  .paper-track .thumb{grid-column:1/-1;width:auto;max-width:min(100%,13rem);margin-top:.4rem}
  .paper-track .thumb img{max-height:4.5rem;object-fit:contain;object-position:left}
 }
+
+/* Side-by-side profile and recruitment on wide screens. */
+@media(min-width:1001px){
+ .hero{display:grid;grid-template-columns:1fr 1.06fr;align-items:center;gap:clamp(24px,2.4vw,54px);padding-block:clamp(30px,2.6vw,52px)}
+ .profile{grid-template-columns:minmax(0,1fr) clamp(132px,12vw,208px);column-gap:clamp(18px,1.7vw,38px)}
+ .hero h1{font-size:clamp(2.75rem,4.25vw,4.6rem);gap:.25em}
+ .school{font-size:clamp(1rem,1.3vw,1.17rem);text-wrap:balance}
+ .school a{white-space:nowrap}
+ .contacts{gap:.4rem clamp(12px,1vw,24px)}
+ .contacts a{gap:6px;font-size:clamp(.9rem,1.02vw,.98rem)}
+ #join{margin:0;border:0;border-left:1px solid #bed3e8;padding:0 0 0 clamp(24px,2.4vw,54px)}
+ #join .invite{text-wrap:balance}
+ .support p{text-wrap:pretty}
+ #wave{mask-image:linear-gradient(0deg,#0006,#0001 20%,transparent 72%)}
+}
+@media(min-width:1001px) and (max-width:1359px){
+ .profile .contacts{display:grid;grid-template-columns:max-content max-content;gap:.1rem 1.4rem}
+ .role{font-size:clamp(1.05rem,1.5vw,1.3rem)}
+ .topics{font-size:clamp(.82rem,1.12vw,.93rem);column-gap:.85rem}
+}
+@media(min-width:1001px) and (max-width:1150px){
+ .support p{display:block}
+ .support b{margin-right:.5rem}
+ .role .separator{display:none}
+ .supervision{display:block}
+}
