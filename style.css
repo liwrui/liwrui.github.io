@@ -32,15 +32,17 @@ nav a[aria-current]:after{content:"";position:absolute;bottom:0;left:0;right:0;h
 #language{gap:8px;font-size:.94rem}
 #menu{display:none}
 #about{isolation:isolate;position:relative;background:linear-gradient(112deg,#f8fbff 8%,#f1f7ff 59%,#e6f2ff 100%);overflow:hidden}
-#wave{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
-.hero{display:grid;grid-template-columns:62% 38%;grid-template-rows:auto auto;align-content:center;padding:clamp(58px,5.1vw,85px) 0 clamp(65px,5.7vw,94px)}
+#wave{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;mask-image:linear-gradient(65deg,#0001 55%,#0002 80%,#000b 99%)}
+.hero{padding-block:1.7rem 2.15rem}
+.profile{display:grid;grid-template-columns:minmax(0,max-content) clamp(150px,13vw,184px);column-gap:clamp(32px,4vw,76px);justify-content:start}
 .heading{align-self:end}
+.profile .contacts{grid-column:1;align-self:start}
 h1{display:flex;align-items:baseline;gap:23px;font-size:clamp(3.5rem,5.65vw,5.05rem);line-height:1.08;letter-spacing:-.045em;margin-left:-.035em}
 h1 span{font:500 .48em/1 'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif;letter-spacing:.07em;color:#244264}
 .role{margin:1rem 0 2px;color:var(--blue);font-size:1.34rem;font-weight:600;letter-spacing:-.025em}
 .school{font-size:1.17rem;color:#1b344f;letter-spacing:-.017em}
-.intro>p{max-width:615px;font-size:1.075rem;line-height:1.78;margin:1.25rem 0 1.55rem;color:#314760;letter-spacing:-.012em;text-wrap:pretty}
-.portrait{grid-column:2;grid-row:1/3;align-self:center;justify-self:center;width:min(81%,345px);height:auto;aspect-ratio:.94;object-fit:cover;border-radius:15px;box-shadow:0 14px 36px #203f7024,0 2px 5px #2145770d}
+
+.portrait{grid-column:2;grid-row:1/3;align-self:center;margin:0;position:relative;isolation:isolate;border-radius:13px}
 .contacts{gap:clamp(17px,2.2vw,36px);flex-wrap:wrap;color:#153863}
 .contacts>*{gap:9px;font-size:.98rem;font-weight:500;min-height:36px}
 .contacts svg{width:1.37rem;height:1.37rem}
@@ -89,10 +91,10 @@ dialog h2{font-size:1.86rem;padding-right:1.2rem}
 #figure{width:min(93vw,900px);text-align:center;padding-top:55px}
 #figure img{width:100%;max-height:55vh;object-fit:contain}
 html[lang=zh-CN] h2{font-size:1.95rem;letter-spacing:.025em}
-html[lang=zh-CN] .intro p{line-height:2}
+html[lang=zh-CN] #join p{line-height:2}
 @media(max-width:1050px){
  .wrap{width:89%}nav{gap:22px;font-size:.925rem}.tools{margin-left:22px;padding-left:20px}
- .portrait{width:79%;justify-self:end;margin-right:5%}.intro>p{font-size:1.02rem}.school{font-size:1.06rem}.contacts{gap:20px}.contacts>*{font-size:.93rem;gap:7px}
+ .school{font-size:1.06rem}.contacts{gap:20px}.contacts>*{font-size:.93rem;gap:7px}
 }
 @media(max-width:890px){
  :root{--bar:69px}.tools{border:none;padding:0;gap:22px}.signature{font-size:2.7rem}
@@ -104,10 +106,12 @@ html[lang=zh-CN] .intro p{line-height:2}
 
 }
 @media(max-width:760px){
- .hero{grid-template-columns:auto 28%;padding:42px 0 46px;gap:20px 12px}
- .portrait{grid-row:1;width:100%;margin:0;border-radius:10px;max-width:155px}
+ .hero{padding-block:32px 46px}
+ .profile{grid-template-columns:1fr 28%;gap:6px 10px}
+ .profile .contacts{grid-column:1/-1}
+ #wave{mask-image:linear-gradient(transparent 60%,#0002 87%,#0007)}
+ .portrait{grid-row:1;width:100%;justify-self:end;border-radius:10px;max-width:155px;aspect-ratio:.94;box-shadow:0 8px 22px #203f701c}
  .heading{align-self:center}
- .intro{grid-column:1/-1}.intro>p{margin:0 0 17px;max-width:none;font-size:1rem}
  h1{font-size:clamp(2.05rem,7.25vw,3.3rem);gap:10px}.school{font-size:.98rem;line-height:1.45}.school a{display:block}
  .role{margin-top:.7rem;font-size:1.08rem}.contacts{gap:8px 6%}
  .block{padding-top:2rem}h2,html[lang=zh-CN] h2{font-size:1.75rem}.toggle{font-size:.89rem}
@@ -118,10 +122,9 @@ html[lang=zh-CN] .intro p{line-height:2}
 }
 @media(max-width:550px){
  :root{--bar:62px}.signature{font-size:2.46rem}.wrap{width:90%}
- .hero{padding:32px 0 40px;gap:18px 6px;grid-template-columns:1fr 29%}
  .role{font-size:1rem;margin-top:.55rem}.school{font-size:.875rem}
  h1{font-size:clamp(1.85rem,8.3vw,2.8rem);gap:9px}h1 span{font-size:.52em}
- .intro>p{font-size:1rem;line-height:1.65}.contacts{justify-content:space-between;gap:5px}.contacts>*{font-size:.875rem;gap:5px}
+ .contacts{justify-content:space-between;gap:5px}.contacts>*{font-size:.875rem;gap:5px}
  .contacts svg,.contacts a:nth-child(2) svg{width:17px}.contacts a:nth-child(2) svg{display:none}
  h2,html[lang=zh-CN] h2{font-size:1.58rem}.toggle{font-size:.875rem;gap:2px}.toggle svg{width:16px}
  .section-head{gap:8px;flex-wrap:wrap}article{display:block;padding:1.4rem 0}.thumb{width:85%;margin:0 auto 1.25rem}
@@ -131,24 +134,22 @@ html[lang=zh-CN] .intro p{line-height:2}
 }
 @media(max-width:380px){
  .contacts{display:grid;grid-template-columns:1fr 1.25fr}.contacts a:nth-child(2) svg{display:block}
- .portrait{align-self:start}h1{flex-wrap:wrap}
+ h1{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 /* Profile and recruitment */
-.hero{padding:clamp(38px,3.9vw,62px) 0 clamp(55px,4.75vw,80px)}
 .hero h1{font-size:clamp(3.5rem,5vw,4.6rem)}
 .role{margin:.75rem 0 0}
 .contacts{margin-top:.9rem;gap:clamp(15px,2.1vw,32px)}
-#join{margin-top:1.25rem;border-top:1px solid #c1d6eb;padding-top:1.25rem;max-width:675px;scroll-margin-top:15px}
+#join{margin-top:1.45rem;border-top:1px solid #c1d6eb;padding-top:1.25rem;scroll-margin-top:15px}
 #join h2,html[lang=zh-CN] #join h2{font-size:1.65rem;color:#104581}
-#join .invite{line-height:1.52;font-size:1.065rem;margin:.48rem 0 .5rem;max-width:640px}
-.bio-contact{display:flex;align-items:center;gap:1.55rem;flex-wrap:wrap;color:var(--blue);font-weight:500;font-size:.94rem}
+#join .invite{line-height:1.52;font-size:1.065rem;margin:.48rem 0 .5rem}
+.bio-contact{display:flex;align-items:center;gap:1.55rem;flex-wrap:wrap;color:var(--blue);font-weight:400;font-size:.94rem}
 #policies{padding:1.65rem 0;border-bottom:1px solid var(--line)}
 .bio-text p+p{margin-top:1em}
 .bio-text a{color:var(--blue);text-decoration:underline;text-decoration-color:#a2c0df;text-underline-offset:3px}
 .bio-text{padding-top:1.45rem;font-size:1.035rem;line-height:1.83;text-wrap:pretty}
-.bio-text strong{color:#122f54}
 .bio-contact{margin-top:1.2rem}
 .bio-contact span{color:var(--dim)}
 /* Three stages of the research program */
@@ -202,17 +203,13 @@ article .meta .other{background:#f0f3f6;color:#526476;font-weight:500}
 @media(max-width:890px){
  .contacts{justify-content:flex-start;gap:.55rem 1rem}
  .hero h1{font-size:3.2rem}
- .hero{grid-template-columns:64% 36%}
  .stage:not(:last-child):after{width:16%;left:95%}
  .stage strong{min-height:4.14em}
  .topics{font-size:.94rem}
  .group-title h3{font-size:1.04rem}
- .portrait{align-self:start;margin-top:2.3rem}
 }
 @media(max-width:760px){
- .hero{grid-template-columns:1fr 28%;padding:34px 0 46px;gap:6px 10px}
  .hero h1{font-size:clamp(1.9rem,7.8vw,3.1rem)}
- .portrait{margin:0;align-self:center}
  .role{margin-top:.55rem}
  .contacts{margin-top:.55rem;gap:.5rem 1.4rem}
  #join{padding-top:1rem;margin-top:.95rem}
@@ -261,11 +258,8 @@ article .meta .other{background:#f0f3f6;color:#526476;font-weight:500}
  #filters:has(#reset[hidden]),#filters{grid-template-columns:1.23fr 1fr .65fr}
 }
 /* Portrait, openings and mentoring */
-.portrait{position:relative;isolation:isolate}
 .portrait:before{content:"";position:absolute;z-index:-1;inset:-12px 12px 12px -12px;border-radius:inherit;border:1px solid #88b0db;opacity:.76}
 .photo{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
-.hero{padding-block:clamp(34px,3.2vw,52px) clamp(48px,4vw,68px)}
-#join{margin-top:1rem;padding-top:1rem}
 #join .invite strong{color:#b62733;font-weight:600}
 .topics{display:flex;gap:.12rem 1rem;flex-wrap:wrap;color:#214f82;font-size:.93rem;font-weight:500}
 .topics li{display:flex;align-items:center;gap:.44rem}
@@ -319,29 +313,27 @@ article .meta .other{background:#f0f3f6;color:#526476;font-weight:500}
 .rank-note{margin-top:1.1rem}
 article .meta .venue{color:#a12436;font-weight:700;margin:0}
 article .meta .venue-rank{font-size:.8rem;border:1px solid #d1d9e2;border-radius:4px;padding:0 .45em;margin:0;color:#37485c}
-.portrait{margin:0}
 .portrait-caption{display:none}
 @media(min-width:761px){
- .hero .portrait{width:min(77%,238px);max-width:238px;align-self:center;justify-self:center;aspect-ratio:auto;box-shadow:none;margin:0}
  .portrait:before{display:none}
  .portrait .photo{height:auto;aspect-ratio:.94;box-shadow:0 8px 22px #203f701c}
- .portrait-caption{display:flex;align-items:baseline;gap:.55em;margin-top:1rem;padding-left:.75rem;border-left:2px solid #8baac9;font-size:.91rem;line-height:1.45;color:var(--dim)}
+ .portrait-caption{display:flex;align-items:baseline;justify-content:center;gap:.5em;margin-top:.5rem;font-size:.91rem;line-height:1.45;color:var(--dim)}
  .portrait-caption strong{color:var(--navy);font-weight:600}
  .portrait-caption a{color:var(--blue)}
 }
 footer .wrap{flex-wrap:wrap;padding-block:1rem}
-footer .traffic{display:flex;flex-direction:column;gap:.35rem;align-items:center;color:var(--dim)}
-.traffic img{width:210px;max-width:100%;height:auto}
+footer .traffic{display:inline-flex;align-items:center;gap:.45rem;color:var(--dim);min-height:36px;flex-wrap:wrap;justify-content:center}
+.map-link{color:var(--blue)}
+.traffic img{display:block}
+.traffic:hover .map-link{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:890px){footer .wrap{flex-direction:column;justify-content:center;gap:.45rem}}
 @media(min-width:761px) and (max-width:1000px){
- .portrait{align-self:center;margin-top:0}
- .hero{grid-template-columns:63% 37%}
  .topics{column-gap:.75rem}
  .support p{display:block}.support b{margin-right:8px}
  .timeline li{grid-template-columns:80px 24px 1fr;gap:12px}
  .timeline li:not(:last-child):after{left:103.5px}
 }
 @media(max-width:760px){
- .hero{padding-block:32px 46px}
  .portrait:before{inset:-6px 6px 6px -6px}
  #biography{padding-bottom:2.1rem}
  .bio-text.zh{text-align:left;line-height:1.86}
@@ -358,7 +350,7 @@ footer .traffic{display:flex;flex-direction:column;gap:.35rem;align-items:center
 @media(max-width:560px){
  .role .separator{display:none}
  .supervision,.interns{display:block}
- .support p,.support.zh p{display:block}
+ .support p,.support.zh p{display:block;text-wrap:pretty}
  .support b{margin-right:7px}
  .topics{font-size:.9rem}
  #join .invite{font-size:1.02rem}
@@ -382,9 +374,6 @@ article .meta .rank-a{background:#963048;border-color:#963048;color:#fff;font-we
 .paper-track{margin-top:1.1rem;min-width:0}
 @media(min-width:761px){
  .wrap{width:calc(100% - 2 * clamp(20px,2.5vw,64px))}
- .hero{padding-block:1.7rem 2.15rem}
- #join{max-width:58rem}
- #join .invite{max-width:100%}
  .block{padding-top:2rem}
  #news{padding-block:1.8rem}
  .road{gap:2%;padding-block:.85rem}
