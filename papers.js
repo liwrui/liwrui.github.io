@@ -378,6 +378,16 @@ const papers = [
     "authors": "M. Guo, W. Li, C. Wang, Y. Ge, C. Wang#"
   },
   {
+    "ref": "B27",
+    "area": "B",
+    "id": 56,
+    "year": 2027,
+    "venue": "ICLR",
+    "title": "DIGAA: Decoupling Information Gathering and Accurate Answering in Retrieval-Augmented Diffusion Language Models",
+    "authors": "Yikang Li, Shaobo Li, Yike Cui, Xinghui Zhu, Zuodi Si, Wenrui Li, Haochen Shi, Guoqing Chao, Zhenzhou Ji, Bailing Wang",
+    "openreview": "https://openreview.net/forum?id=ZDx5RN3YOE"
+  },
+  {
     "ref": "C01",
     "area": "B",
     "id": 12,
@@ -528,7 +538,7 @@ const papers = [
 // Venue labels use CCF (7th edition), CCF Chinese journal tiers (2025),
 // and the 2025 CAS broad-subject zones. Workshops have their own entries.
 const venueRanks = {
-  'AAAI': ['CCF-A'], 'ACM MM': ['CCF-A'], 'ICML': ['CCF-A'],
+  'AAAI': ['CCF-A'], 'ACM MM': ['CCF-A'], 'ICLR': ['CCF-A'], 'ICML': ['CCF-A'],
   'IEEE TPAMI': ['CCF-A', 'CAS1'], 'IEEE TIP': ['CCF-A', 'CAS1'], 'IEEE TMC': ['CCF-A', 'CAS1'], 'IEEE TMM': ['CCF-A', 'CAS1'],
   'IEEE TCSVT': ['CAS1', 'CCF-B'], 'CAAI Transactions on Intelligence Technology': ['CAS1'],
   'ISPRS Journal of Photogrammetry and Remote Sensing': ['CAS1'],

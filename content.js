@@ -1,6 +1,7 @@
 // News entries use YYYY-MM, English, Chinese and an optional source link.
 // Asterisks highlight names. Keep the most recent entries first.
 const updates = [
+["2026-12", "Two papers I co-authored were accepted at *ICLR 2027*.", "两篇合作论文被 *ICLR 2027* 录用。"],
 ["2026-12", "I’ve been selected as an Area Chair for *ACM MM 2027*.", "我获选担任 *ACM MM 2027* 领域主席（Area Chair，AC）。"],
 ["2026-12", "I will chair the *ICME 2027* special session “Action-Centric Multimodal Intelligence for Embodied Agents: Perception, World Modeling, and Interaction”.", "我将担任 *ICME 2027* 专题分会主席，主办 “Action-Centric Multimodal Intelligence for Embodied Agents: Perception, World Modeling, and Interaction”。"],
 ["2026-12","The *China Space Foundation* will fund my research on sensing and adjusting large antennas in orbit.","获*中国航天基金会*高校航天前沿领域人才创新计划资助，开展大型空间天线在轨感知与自适应调整研究。"],

@@ -250,9 +250,9 @@ article .meta .other{background:#f0f3f6;color:#526476;font-weight:500}
  article p{font-size:.95rem}
  .thumb{margin:1rem auto 0;width:90%}
  #filters .select:nth-child(3){grid-column:1/-1}
- .contacts a:last-child svg{display:none}
+ .contacts a:last-of-type svg{display:none}
 }
-@media(max-width:390px){.contacts{display:grid;grid-template-columns:1fr 1.25fr}.contacts a:last-child svg,.contacts a:nth-child(2) svg{display:block}}
+@media(max-width:390px){.contacts{display:grid;grid-template-columns:1fr 1.25fr}.contacts a:last-of-type svg,.contacts a:nth-child(2) svg{display:block}}
 .subjects>span{white-space:nowrap}
 @media(min-width:761px) and (max-width:890px){
  #filters:has(#reset[hidden]),#filters{grid-template-columns:1.23fr 1fr .65fr}
@@ -313,13 +313,12 @@ article .meta .other{background:#f0f3f6;color:#526476;font-weight:500}
 .rank-note{margin-top:1.1rem}
 article .meta .venue{color:#a12436;font-weight:700;margin:0}
 article .meta .venue-rank{font-size:.8rem;border:1px solid #d1d9e2;border-radius:4px;padding:0 .45em;margin:0;color:#37485c}
-.portrait-caption{display:none}
+.wechat{display:none}
 @media(min-width:761px){
  .portrait:before{display:none}
  .portrait .photo{height:auto;aspect-ratio:.94;box-shadow:0 8px 22px #203f701c}
- .portrait-caption{display:flex;align-items:baseline;justify-content:center;gap:.5em;margin-top:.5rem;font-size:.91rem;line-height:1.45;color:var(--dim)}
- .portrait-caption strong{color:var(--navy);font-weight:600}
- .portrait-caption a{color:var(--blue)}
+ .wechat{display:flex;align-items:center;grid-column:1/-1;white-space:nowrap}
+ .wechat strong{color:var(--navy);user-select:all}
 }
 footer .wrap{flex-wrap:wrap;padding-block:1rem}
 footer .traffic{display:inline-flex;align-items:center;gap:.45rem;color:var(--dim);min-height:36px;flex-wrap:wrap;justify-content:center}
@@ -398,7 +397,7 @@ article .meta .rank-a{background:#963048;border-color:#963048;color:#fff;font-we
 /* Side-by-side profile and recruitment on wide screens. */
 @media(min-width:1001px){
  .hero{display:grid;grid-template-columns:1fr 1.06fr;align-items:center;gap:clamp(24px,2.4vw,54px);padding-block:clamp(30px,2.6vw,52px)}
- .profile{grid-template-columns:clamp(150px,14.5vw,204px) minmax(0,1fr);column-gap:clamp(20px,2vw,40px);padding-bottom:1.1rem}
+ .profile{grid-template-columns:clamp(150px,14.5vw,204px) minmax(0,1fr);column-gap:clamp(20px,2vw,40px)}
  /* Let the name and contact rows determine the photo height. */
  .portrait{grid-column:1;align-self:stretch;contain:size;margin-block:clamp(7px,.75vw,14px) 10px}
  .portrait .photo{width:auto;max-width:100%;height:100%;aspect-ratio:auto;margin-inline:auto}
@@ -407,7 +406,7 @@ article .meta .rank-a{background:#963048;border-color:#963048;color:#fff;font-we
  .school{font-size:clamp(1rem,1.3vw,1.17rem);text-wrap:balance}
  .school a{white-space:nowrap}
  .contacts{gap:.4rem clamp(12px,1vw,24px)}
- .contacts a{gap:6px;font-size:clamp(.9rem,1.02vw,.98rem)}
+ .contacts>*{gap:6px;font-size:clamp(.9rem,1.02vw,.98rem);min-height:28px}
  #join{margin:0;border:0;border-left:1px solid #bed3e8;padding:0 0 0 clamp(24px,2.4vw,54px)}
  #join .invite{text-wrap:balance}
  .support p{text-wrap:pretty}
